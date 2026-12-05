@@ -101,5 +101,4 @@ python -m unittest discover -s tests -v
 
 ## ライセンスと免責
 
-- 本ツール自身のスクリプトおよびドキュメントは MIT License（[LICENSE](LICENSE)）の下で提供されます。
-- Unreal Engine、Fab、Quixel Megascans は Epic Games, Inc. の商標または登録商標です。本ツールは非公式の互換移植ユーティリティであり、Epic Games, Inc. とは関係ありません。利用にあたっては Unreal Engine EULA に従ってください。
+MIT
